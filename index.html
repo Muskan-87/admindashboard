@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Admin Panel</h2>
+    <ul>
+      <li>Dashboard</li>
+      <li>Users</li>
+      <li>Tasks</li>
+      <li>Settings</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <h1>Dashboard</h1>
+
+    <!-- CARDS -->
+    <div class="cards">
+      <div class="card">Total Users: <span id="users">5</span></div>
+      <div class="card">Total Tasks: <span id="totalTasks">0</span></div>
+      <div class="card">Completed: <span id="completed">0</span></div>
+      <div class="card">Pending: <span id="pending">0</span></div>
+    </div>
+
+    <!-- ADD TASK -->
+    <div class="task-box">
+      <input type="text" id="taskInput" placeholder="Add new task">
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- SEARCH -->
+    <input type="text" id="search"
+      placeholder="Search tasks..." oninput="renderTasks()">
+
+    <!-- TASK LIST -->
+    <div id="taskList"></div>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
